@@ -1,4 +1,4 @@
-# Trading Research Bot — Pilot Report (2026-12-17_0217)
+# Trading Research Bot — Pilot Report (2026-12-18_0129)
 
 Universe scanned: 426 stocks passed quality filters (market cap, positive earnings, analyst coverage, no persistent 18mo+ downtrend — see config.py).
 
@@ -9,83 +9,83 @@ This is a research aid, not financial advice. Conviction scores are relative ran
 Stocks that score well across valuation vs. sector peers, analyst upside, and (contrarian) distance from their 52-week high, with a stabilization check so we're not just flagging stocks in freefall.
 
 - **SNDK** (Sandisk Corporation) — Technology 🔥 *smart money aligned*
-  Conviction score: 88.3/100 | Price: $92.01 | Sector-relative valuation: 80.1% cheaper than sector median | Analyst upside: 153.5% | Off 52-week high: 68.7%
+  Conviction score: 86.7/100 | Price: $96.55 | Sector-relative valuation: 79.5% cheaper than sector median | Analyst upside: 131.0% | Off 52-week high: 67.2%
 - **MU** (Micron Technology, Inc.) — Technology 🔥 *smart money aligned*
-  Conviction score: 81.2/100 | Price: $801.79 | Sector-relative valuation: 63.6% cheaper than sector median | Analyst upside: 73.9% | Off 52-week high: 36.1%
+  Conviction score: 80.2/100 | Price: $859.81 | Sector-relative valuation: 61.6% cheaper than sector median | Analyst upside: 62.2% | Off 52-week high: 31.5%
 - **WDC** (Western Digital Corporation) — Technology 🔥 *smart money aligned*
-  Conviction score: 79.9/100 | Price: $347.80 | Sector-relative valuation: 58.2% cheaper than sector median | Analyst upside: 63.7% | Off 52-week high: 56.5%
+  Conviction score: 79.6/100 | Price: $380.03 | Sector-relative valuation: 55.7% cheaper than sector median | Analyst upside: 49.9% | Off 52-week high: 52.5%
 - **MPC** (Marathon Petroleum Corporation) — Energy 🔥 *smart money aligned*
-  Conviction score: 79.6/100 | Price: $340.47 | Sector-relative valuation: 43.6% cheaper than sector median | Analyst upside: 24.4% | Off 52-week high: 31.1%
-- **GEV** (GE Vernova Inc.) — Industrials 🔥 *smart money aligned*
-  Conviction score: 79.0/100 | Price: $767.07 | Sector-relative valuation: 21.4% cheaper than sector median | Analyst upside: 45.4% | Off 52-week high: 35.9%
+  Conviction score: 78.5/100 | Price: $353.00 | Sector-relative valuation: 45.0% cheaper than sector median | Analyst upside: 20.0% | Off 52-week high: 28.5%
 - **DVA** (DaVita Inc.) — Healthcare 🔥 *smart money aligned*
-  Conviction score: 79.0/100 | Price: $155.45 | Sector-relative valuation: 65.0% cheaper than sector median | Analyst upside: 43.0% | Off 52-week high: 37.2%
-- **SMCI** (Super Micro Computer, Inc.) — Technology 🔥 *smart money aligned*
-  Conviction score: 76.8/100 | Price: $23.04 | Sector-relative valuation: 83.5% cheaper than sector median | Analyst upside: 89.2% | Off 52-week high: 55.2%
-- **APA** (APA Corporation) — Energy 🔥 *smart money aligned*
-  Conviction score: 75.5/100 | Price: $38.05 | Sector-relative valuation: 49.6% cheaper than sector median | Analyst upside: 29.4% | Off 52-week high: 28.2%
-- **CVS** (CVS Health Corporation) — Healthcare 🔥 *smart money aligned*
-  Conviction score: 75.4/100 | Price: $76.74 | Sector-relative valuation: 73.5% cheaper than sector median | Analyst upside: 42.3% | Off 52-week high: 30.7%
-- **DELL** (Dell Technologies Inc.) — Technology 🔥 *smart money aligned*
-  Conviction score: 74.9/100 | Price: $322.70 | Sector-relative valuation: 53.9% cheaper than sector median | Analyst upside: 47.9% | Off 52-week high: 45.8%
-- **VLO** (Valero Energy Corporation) — Energy 🔥 *smart money aligned*
-  Conviction score: 74.8/100 | Price: $333.48 | Sector-relative valuation: 38.2% cheaper than sector median | Analyst upside: 19.4% | Off 52-week high: 27.7%
+  Conviction score: 78.2/100 | Price: $162.87 | Sector-relative valuation: 63.9% cheaper than sector median | Analyst upside: 36.5% | Off 52-week high: 34.2%
 - **HPE** (Hewlett Packard Enterprise Comp) — Technology 🔥 *smart money aligned*
-  Conviction score: 74.8/100 | Price: $44.36 | Sector-relative valuation: 51.0% cheaper than sector median | Analyst upside: 45.2% | Off 52-week high: 39.7%
+  Conviction score: 78.0/100 | Price: $47.15 | Sector-relative valuation: 49.1% cheaper than sector median | Analyst upside: 36.6% | Off 52-week high: 35.9%
+- **SMCI** (Super Micro Computer, Inc.) — Technology 🔥 *smart money aligned*
+  Conviction score: 77.3/100 | Price: $25.44 | Sector-relative valuation: 82.2% cheaper than sector median | Analyst upside: 71.4% | Off 52-week high: 50.5%
+- **GEV** (GE Vernova Inc.) — Industrials 🔥 *smart money aligned*
+  Conviction score: 77.0/100 | Price: $805.20 | Sector-relative valuation: 19.1% cheaper than sector median | Analyst upside: 38.1% | Off 52-week high: 32.7%
+- **CVS** (CVS Health Corporation) — Healthcare 🔥 *smart money aligned*
+  Conviction score: 76.1/100 | Price: $78.27 | Sector-relative valuation: 73.4% cheaper than sector median | Analyst upside: 39.5% | Off 52-week high: 29.3%
+- **APA** (APA Corporation) — Energy 🔥 *smart money aligned*
+  Conviction score: 75.5/100 | Price: $39.14 | Sector-relative valuation: 50.0% cheaper than sector median | Analyst upside: 25.8% | Off 52-week high: 26.1%
+- **TWLO** (Twilio Inc.) — Technology 🔥 *smart money aligned*
+  Conviction score: 74.6/100 | Price: $177.18 | Sector-relative valuation: 29.2% cheaper than sector median | Analyst upside: 48.1% | Off 52-week high: 42.5%
 - **AMAT** (Applied Materials, Inc.) — Technology 🔥 *smart money aligned*
-  Conviction score: 74.1/100 | Price: $304.90 | Sector-relative valuation: 16.1% cheaper than sector median | Analyst upside: 80.2% | Off 52-week high: 58.8%
-- **NVDA** (NVIDIA Corporation) — Technology
-  Conviction score: 73.3/100 | Price: $123.28 | Sector-relative valuation: 53.5% cheaper than sector median | Analyst upside: 88.2% | Off 52-week high: 49.3%
-- **UNH** (UnitedHealth Group Incorporated) — Healthcare 🔥 *smart money aligned*
-  Conviction score: 73.2/100 | Price: $338.88 | Sector-relative valuation: 42.1% cheaper than sector median | Analyst upside: 38.6% | Off 52-week high: 26.6%
-- **LRCX** (Lam Research Corporation) — Technology 🔥 *smart money aligned*
-  Conviction score: 72.7/100 | Price: $184.87 | Sector-relative valuation: 6.6% cheaper than sector median | Analyst upside: 86.3% | Off 52-week high: 57.8%
-- **CMI** (Cummins Inc.) — Industrials 🔥 *smart money aligned*
-  Conviction score: 72.2/100 | Price: $424.02 | Sector-relative valuation: 31.0% cheaper than sector median | Analyst upside: 41.3% | Off 52-week high: 42.5%
-- **FSLR** (First Solar, Inc.) — Technology 🔥 *smart money aligned*
-  Conviction score: 72.1/100 | Price: $140.54 | Sector-relative valuation: 71.4% cheaper than sector median | Analyst upside: 71.7% | Off 52-week high: 56.2%
-- **CF** (CF Industries Holdings, Inc.) — Basic Materials
-  Conviction score: 72.0/100 | Price: $105.42 | Sector-relative valuation: 63.6% cheaper than sector median | Analyst upside: 24.7% | Off 52-week high: 25.7%
+  Conviction score: 73.1/100 | Price: $326.57 | Sector-relative valuation: 14.2% cheaper than sector median | Analyst upside: 66.3% | Off 52-week high: 55.8%
+- **UNH** (UnitedHealth Group Incorporated) — Healthcare
+  Conviction score: 73.1/100 | Price: $349.16 | Sector-relative valuation: 41.7% cheaper than sector median | Analyst upside: 33.3% | Off 52-week high: 24.4%
+- **DELL** (Dell Technologies Inc.) — Technology 🔥 *smart money aligned*
+  Conviction score: 73.0/100 | Price: $349.76 | Sector-relative valuation: 51.1% cheaper than sector median | Analyst upside: 35.7% | Off 52-week high: 41.3%
 - **NEM** (Newmont Corporation) — Basic Materials
-  Conviction score: 71.4/100 | Price: $102.86 | Sector-relative valuation: 42.2% cheaper than sector median | Analyst upside: 28.3% | Off 52-week high: 24.0%
+  Conviction score: 72.5/100 | Price: $104.71 | Sector-relative valuation: 42.7% cheaper than sector median | Analyst upside: 26.0% | Off 52-week high: 22.6%
+- **CF** (CF Industries Holdings, Inc.) — Basic Materials
+  Conviction score: 72.5/100 | Price: $107.07 | Sector-relative valuation: 64.4% cheaper than sector median | Analyst upside: 22.8% | Off 52-week high: 24.6%
+- **CMI** (Cummins Inc.) — Industrials 🔥 *smart money aligned*
+  Conviction score: 71.8/100 | Price: $435.25 | Sector-relative valuation: 30.5% cheaper than sector median | Analyst upside: 37.7% | Off 52-week high: 41.0%
+- **NVDA** (NVIDIA Corporation) — Technology
+  Conviction score: 71.8/100 | Price: $137.77 | Sector-relative valuation: 50.9% cheaper than sector median | Analyst upside: 68.4% | Off 52-week high: 43.4%
+- **FSLR** (First Solar, Inc.) — Technology 🔥 *smart money aligned*
+  Conviction score: 71.7/100 | Price: $148.21 | Sector-relative valuation: 71.6% cheaper than sector median | Analyst upside: 61.6% | Off 52-week high: 53.8%
+- **EXPE** (Expedia Group, Inc.) — Consumer Cyclical
+  Conviction score: 71.5/100 | Price: $233.66 | Sector-relative valuation: 38.1% cheaper than sector median | Analyst upside: 40.7% | Off 52-week high: 31.7%
 
 ## Diamond-in-the-rough candidates
 
 Stocks at least 25% off their 52-week high, still carrying at least 15% analyst upside, and priced at or below their sector's median valuation — i.e. potentially good businesses that got beaten down.
 
 - **SNDK** (Sandisk Corporation) — Technology 🔥 *smart money aligned*
-  Conviction score: 88.3/100 | Price: $92.01 | Sector-relative valuation: 80.1% cheaper than sector median | Analyst upside: 153.5% | Off 52-week high: 68.7%
+  Conviction score: 86.7/100 | Price: $96.55 | Sector-relative valuation: 79.5% cheaper than sector median | Analyst upside: 131.0% | Off 52-week high: 67.2%
 - **ALB** (Albemarle Corporation) — Basic Materials
-  Conviction score: 61.0/100 | Price: $78.25 | Sector-relative valuation: 8.7% cheaper than sector median | Analyst upside: 63.6% | Off 52-week high: 64.6%
+  Conviction score: 60.0/100 | Price: $82.16 | Sector-relative valuation: 6.7% cheaper than sector median | Analyst upside: 55.8% | Off 52-week high: 62.8%
 - **AMAT** (Applied Materials, Inc.) — Technology 🔥 *smart money aligned*
-  Conviction score: 74.1/100 | Price: $304.90 | Sector-relative valuation: 16.1% cheaper than sector median | Analyst upside: 80.2% | Off 52-week high: 58.8%
+  Conviction score: 73.1/100 | Price: $326.57 | Sector-relative valuation: 14.2% cheaper than sector median | Analyst upside: 66.3% | Off 52-week high: 55.8%
 - **LRCX** (Lam Research Corporation) — Technology 🔥 *smart money aligned*
-  Conviction score: 72.7/100 | Price: $184.87 | Sector-relative valuation: 6.6% cheaper than sector median | Analyst upside: 86.3% | Off 52-week high: 57.8%
-- **WDC** (Western Digital Corporation) — Technology 🔥 *smart money aligned*
-  Conviction score: 79.9/100 | Price: $347.80 | Sector-relative valuation: 58.2% cheaper than sector median | Analyst upside: 63.7% | Off 52-week high: 56.5%
+  Conviction score: 71.2/100 | Price: $199.65 | Sector-relative valuation: 1.3% cheaper than sector median | Analyst upside: 67.7% | Off 52-week high: 54.5%
 - **FSLR** (First Solar, Inc.) — Technology 🔥 *smart money aligned*
-  Conviction score: 72.1/100 | Price: $140.54 | Sector-relative valuation: 71.4% cheaper than sector median | Analyst upside: 71.7% | Off 52-week high: 56.2%
+  Conviction score: 71.7/100 | Price: $148.21 | Sector-relative valuation: 71.6% cheaper than sector median | Analyst upside: 61.6% | Off 52-week high: 53.8%
+- **WDC** (Western Digital Corporation) — Technology 🔥 *smart money aligned*
+  Conviction score: 79.6/100 | Price: $380.03 | Sector-relative valuation: 55.7% cheaper than sector median | Analyst upside: 49.9% | Off 52-week high: 52.5%
 - **SMCI** (Super Micro Computer, Inc.) — Technology 🔥 *smart money aligned*
-  Conviction score: 76.8/100 | Price: $23.04 | Sector-relative valuation: 83.5% cheaper than sector median | Analyst upside: 89.2% | Off 52-week high: 55.2%
+  Conviction score: 77.3/100 | Price: $25.44 | Sector-relative valuation: 82.2% cheaper than sector median | Analyst upside: 71.4% | Off 52-week high: 50.5%
 - **TER** (Teradyne, Inc.) — Technology 🔥 *smart money aligned*
-  Conviction score: 67.5/100 | Price: $237.69 | Sector-relative valuation: 7.4% cheaper than sector median | Analyst upside: 61.2% | Off 52-week high: 51.3%
-- **FLEX** (Flex Ltd.) — Technology 🔥 *smart money aligned*
-  Conviction score: 69.8/100 | Price: $81.51 | Sector-relative valuation: 0.6% cheaper than sector median | Analyst upside: 74.8% | Off 52-week high: 51.2%
+  Conviction score: 64.4/100 | Price: $255.20 | Sector-relative valuation: 2.7% cheaper than sector median | Analyst upside: 47.7% | Off 52-week high: 47.7%
 - **LVS** (Las Vegas Sands Corp.) — Consumer Cyclical
-  Conviction score: 65.0/100 | Price: $34.24 | Sector-relative valuation: 36.6% cheaper than sector median | Analyst upside: 39.0% | Off 52-week high: 49.4%
-- **NVDA** (NVIDIA Corporation) — Technology
-  Conviction score: 73.3/100 | Price: $123.28 | Sector-relative valuation: 53.5% cheaper than sector median | Analyst upside: 88.2% | Off 52-week high: 49.3%
+  Conviction score: 65.6/100 | Price: $35.47 | Sector-relative valuation: 34.3% cheaper than sector median | Analyst upside: 33.4% | Off 52-week high: 47.6%
 - **CAT** (Caterpillar, Inc.) — Industrials 🔥 *smart money aligned*
-  Conviction score: 70.5/100 | Price: $544.63 | Sector-relative valuation: 16.0% cheaper than sector median | Analyst upside: 42.9% | Off 52-week high: 49.3%
+  Conviction score: 68.8/100 | Price: $569.64 | Sector-relative valuation: 14.5% cheaper than sector median | Analyst upside: 36.6% | Off 52-week high: 46.9%
 - **LYB** (LyondellBasell Industries NV) — Basic Materials
-  Conviction score: 69.3/100 | Price: $44.88 | Sector-relative valuation: 47.4% cheaper than sector median | Analyst upside: 52.8% | Off 52-week high: 46.5%
-- **DELL** (Dell Technologies Inc.) — Technology 🔥 *smart money aligned*
-  Conviction score: 74.9/100 | Price: $322.70 | Sector-relative valuation: 53.9% cheaper than sector median | Analyst upside: 47.9% | Off 52-week high: 45.8%
+  Conviction score: 69.3/100 | Price: $46.50 | Sector-relative valuation: 46.9% cheaper than sector median | Analyst upside: 47.4% | Off 52-week high: 44.6%
+- **NVDA** (NVIDIA Corporation) — Technology
+  Conviction score: 71.8/100 | Price: $137.77 | Sector-relative valuation: 50.9% cheaper than sector median | Analyst upside: 68.4% | Off 52-week high: 43.4%
+- **TWLO** (Twilio Inc.) — Technology 🔥 *smart money aligned*
+  Conviction score: 74.6/100 | Price: $177.18 | Sector-relative valuation: 29.2% cheaper than sector median | Analyst upside: 48.1% | Off 52-week high: 42.5%
 - **FIX** (Comfort Systems USA, Inc.) — Industrials 🔥 *smart money aligned*
-  Conviction score: 66.4/100 | Price: $1152.99 | Sector-relative valuation: 2.9% cheaper than sector median | Analyst upside: 43.5% | Off 52-week high: 44.4%
+  Conviction score: 66.2/100 | Price: $1209.93 | Sector-relative valuation: 0.0% cheaper than sector median | Analyst upside: 36.8% | Off 52-week high: 41.7%
+- **DELL** (Dell Technologies Inc.) — Technology 🔥 *smart money aligned*
+  Conviction score: 73.0/100 | Price: $349.76 | Sector-relative valuation: 51.1% cheaper than sector median | Analyst upside: 35.7% | Off 52-week high: 41.3%
 
 ## Notes
 
-🔥 = "smart money aligned": 49 of the diamond-in-the-rough candidates above also have insiders, institutions, or Congress members net *buying* recently — not just cheap on paper. See README for how each of those signals is sourced and their limitations (insider trading data is solid/official; institutional 13F data is approximate and quarterly; congressional trading data is experimental, Senate-only for now, and discounts purchases where the stock already ran up 30%+ between the trade date and disclosure as stale/late signals).
+🔥 = "smart money aligned": 40 of the diamond-in-the-rough candidates above also have insiders, institutions, or Congress members net *buying* recently — not just cheap on paper. See README for how each of those signals is sourced and their limitations (insider trading data is solid/official; institutional 13F data is approximate and quarterly; congressional trading data is experimental, Senate-only for now, and discounts purchases where the stock already ran up 30%+ between the trade date and disclosure as stale/late signals).
 
 Still not yet incorporated: news sentiment and Reddit chatter (Phase 3) and an LLM-written thesis per stock (Phase 3). Sanity-check a few names above against what you already know before trusting the rankings.
